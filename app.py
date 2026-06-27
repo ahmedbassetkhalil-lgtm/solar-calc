@@ -37,3 +37,4 @@ if 'page' in st.session_state:
     elif st.session_state.page == "erp_dashboard":
         st.write("---")
         st.title("VYNX ERP Dashboard")
+        # هنا سنبني الـ ERP لاحقاً
